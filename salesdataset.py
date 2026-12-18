@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 
-df = pd.read_csv("sales.csv")
+df = pd.read_csv("sales_data.csv")
 
 st.title("Sales Dashboard")
 
